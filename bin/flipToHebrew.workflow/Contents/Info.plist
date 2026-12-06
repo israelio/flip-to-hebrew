@@ -18,14 +18,6 @@
 			</dict>
 			<key>NSMessage</key>
 			<string>runWorkflowAsService</string>
-			<key>NSReturnTypes</key>
-			<array>
-				<string>public.utf8-plain-text</string>
-			</array>
-			<key>NSSendTypes</key>
-			<array>
-				<string>public.utf8-plain-text</string>
-			</array>
 		</dict>
 	</array>
 </dict>
