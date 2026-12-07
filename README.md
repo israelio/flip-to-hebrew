@@ -1,21 +1,33 @@
 ## flip-to-hebrew
 
-Someone asked me if there is a tool for mac to flip written english test to hebrew if he forgot to switch the keyboard from english to hebrew prior of writing something.
+Someone asked me if there is a tool for Mac to flip written English text to Hebrew if they forgot to switch the keyboard from English to Hebrew before writing something.
 
-Back in the Microsoft Windows days there was a tool by the name of [הפוך על הפוך](http://www.freeware.co.il/hebrew/) but I havent been able to find a mac version of it and that person wanted the same experience on the mac, to be able and flip the gibrish text to hebrew with a shortcut.
+Back in the Microsoft Windows days there was a tool by the name of [הפוך על הפוך](http://www.freeware.co.il/hebrew/) but I haven't been able to find a Mac version of it, and that person wanted the same experience on the Mac: to be able to flip the gibberish text to Hebrew with a shortcut.
 
-So i've created this simple apple script for him which can be installed quickly as a service on your mac and you can also assign a shortcut key for it.
+So I've created this simple AppleScript for them, which can be installed quickly as a Quick Action (Service) on your Mac, and you can also assign a shortcut key to it.
 
-v1.1 - Added support for hebrew to english and english to hebrew flip
+v1.1 - Added support for Hebrew to English and English to Hebrew flip
 
-### installation instruction
+v1.2 - Works without a selection: if text is selected only the selection is flipped, otherwise all the text in the focused text box is flipped
 
-Download the automator package from [here](https://github.com/israelio/flip-to-hebrew/raw/master/bin/flipToHebrew.zip)
+v1.3 - After flipping, the keyboard language switches to match the flipped text
 
-Open the zip, double click on the automator package (flipToHebrew.workflow) and choose to install it.
+### Installation instructions
 
-![alt text](https://github.com/israelio/flip-to-hebrew/raw/master/doc/install.png "Install the workflow")
+Download the Automator package from [here](https://github.com/israelio/flip-to-hebrew/raw/master/bin/flipToHebrew.zip)
 
-In order to assign a shortcut open the keyboard settings pane and choose shortcuts, choose Services on the left menu and under Text service on the right choose flipToHebrew and assign it a shortcut of your choice.
+Open the zip, double-click the Automator package (flipToHebrew.workflow) and choose to install it.
 
-![alt text](https://github.com/israelio/flip-to-hebrew/raw/master/doc/shortcut.png "assigna  shortcut")
+![Install the workflow](doc/install.png "Install the workflow")
+
+In order to assign a shortcut, open System Settings, choose Keyboard, click Keyboard Shortcuts…, choose Services on the left menu, and under General on the right choose flipToHebrew and double-click its key combination to assign a shortcut of your choice.
+
+![Assign a shortcut](doc/shortcut.png "Assign a shortcut")
+
+### Permissions
+
+The Quick Action copies and pastes the text for you by sending keystrokes, so you need to allow it once: open System Settings → Privacy & Security → **Device Control and Data Access** (called **Accessibility** on older macOS versions) and turn on **WorkflowServiceRunner.xpc**. macOS adds it to the list the first time the Quick Action tries to send keystrokes. Without it you will get the error "Automator Workflow Runner (WorkflowServiceRunner, flipToHebrew) is not allowed to send keystrokes".
+
+### Known limitation
+
+The shortcut does nothing in WhatsApp. The flip script itself works there, but WhatsApp does not seem to pass Services keyboard shortcuts to Quick Actions.
