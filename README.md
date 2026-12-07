@@ -10,6 +10,8 @@ v1.1 - Added support for Hebrew to English and English to Hebrew flip
 
 v1.2 - Works without a selection: if text is selected only the selection is flipped, otherwise all the text in the focused text box is flipped
 
+v1.3 - After flipping, the keyboard language switches to match the flipped text
+
 ### Installation instructions
 
 Download the Automator package from [here](https://github.com/israelio/flip-to-hebrew/raw/master/bin/flipToHebrew.zip)
